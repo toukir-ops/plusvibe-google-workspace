@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plusvibe-gw"
+version = "0.1.0"
+description = "API automation for connecting Google Workspace mailboxes to PlusVibe.ai"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["requests>=2.28"]
+
+[project.optional-dependencies]
+google = ["google-api-python-client>=2.100", "google-auth>=2.23"]
+browser = ["playwright>=1.40", "pyotp>=2.9"]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+plusvibe-gw = "plusvibe_gw.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]

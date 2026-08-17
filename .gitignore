@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local secrets and run artifacts — never commit these
+.env
+*.env
+!.env.example
+service-account*.json
+client_secret*.json
+state/
+runs/
+*.state.json
+report-*.json
+report-*.md

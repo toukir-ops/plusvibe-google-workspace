@@ -1,0 +1,15 @@
+{
+  "workspace_id": "65099a0dd96fae8ab61120c0",
+  "defaults": {
+    "daily_limit": 30,
+    "min_interval": 5,
+    "enable_camp_rampup": true,
+    "camp_rampup_start": 5,
+    "camp_rampup_increment": 3,
+    "enable_warmup": true,
+    "warmup_daily_limit": 20,
+    "enable_warmup_rampup": true,
+    "warmup_rampup_start": 3,
+    "warmup_rampup_increment": 1
+  }
+}
